@@ -1,5 +1,7 @@
 # FlexButton
 
+[English](README.md) | [中文](README_CN.md)
+
 A flexible image-text button component with rich animations for iOS.
 
 ## Features
